@@ -33,3 +33,71 @@ footer {
 footer p {
   text-align: center;
 }
+/* Typography */
+
+html {
+  font-size: 10px;
+}
+
+body {
+  font-family: Georgia, serif;
+  font-size: 1.6rem;
+  line-height: 1.5;
+  letter-spacing: 0.5px;
+  word-spacing: 1px;
+}
+
+h1, h2 {
+  font-family: Arial, sans-serif;
+  letter-spacing: 2px;
+}
+
+h1 {
+  font-size: 3rem;
+  text-align: center;
+}
+
+h2 {
+  font-size: 2.2rem;
+}
+
+h2 + p {
+  text-indent: 20px;
+}
+
+/* Links */
+
+a {
+  color: #aa6666;
+}
+
+a:hover,
+a:focus {
+  text-decoration: none;
+}
+
+/* Lists */
+
+ul,
+ol {
+  line-height: 1.6;
+}
+
+/* Navigation */
+
+nav ul {
+  padding: 0;
+}
+
+nav li {
+  list-style: none;
+  margin-bottom: 10px;
+}
+
+nav a {
+  display: block;
+  border: 1px solid #aa6666;
+  padding: 10px;
+  text-align: center;
+  text-decoration: none;
+}
